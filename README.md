@@ -24,9 +24,3 @@ Everything you log stays in your own browser. Nothing is uploaded, and there are
 - Nutrition values are typical reference values. Restaurant items are approximate; check the chain's posted nutrition when you need exact numbers.
 - Targets and training advice are general fitness guidance for healthy adults, not medical advice.
 - The app is a single `index.html` file. To run it offline, download it and open it in a browser.
-
-## Hosting your own copy
-
-1. Fork this repository, or upload `index.html` to a new public repository.
-2. Go to **Settings → Pages**, set **Source** to *Deploy from a branch*, then pick **main** and **/ (root)**.
-3. After a minute, your copy is live at `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`.
