@@ -2,7 +2,7 @@
 
 A free workout tracker, coach and nutrition log built around a rotating 3D muscle body.
 
-**Open the app:** https://YOUR-USERNAME.github.io/muscle-atlas/
+**Open the app:** https://redeleven857.github.io/muscle-atlas/
 
 ## What it does
 
